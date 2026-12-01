@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Timetable AI",
+    "slug": "timetable-ai",
+    "scheme": "timetableai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f5f7fb"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "tn.rnu.isetmd.timetableai"
+    },
+    "android": {
+      "package": "tn.rnu.isetmd.timetableai",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff",
+        "foregroundImage": "./assets/logo.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sharing",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Timetable AI uses the camera to photograph your timetable.",
+          "photosPermission": "Timetable AI needs access to your photos to pick a timetable image."
+        }
+      ],
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Timetable AI adds your classes to your calendar."
+        }
+      ]
+    ]
+  }
+}

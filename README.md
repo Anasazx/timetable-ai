@@ -14,7 +14,7 @@ Local AI inference through [LM Studio](https://lmstudio.ai/) meets a Spring Boot
 
 Timetable AI turns a timetable image into structured entries and, after validation and user confirmation, a recurring `.ics` calendar. The AI interprets the image; the backend owns validation, job state, and calendar syntax.
 
-The project is currently backend-first. The `frontend/` directory is reserved for the client application and does not yet contain a checked-in frontend.
+Clients: an Angular web app in `frontend/timetable` and a React Native (Expo) mobile app in `mobile/` — see [mobile/README.md](mobile/README.md).
 
 ## Features
 
@@ -79,7 +79,8 @@ The model returns timetable data only. The backend creates `VEVENT`, `RRULE`, `U
 |       `-- main/resources/
 |           |-- application.properties
 |           `-- prompts/
-|-- frontend/                # Reserved for the frontend application
+|-- frontend/                # Angular web client
+|-- mobile/                  # React Native (Expo) mobile client
 `-- samples/                 # Sample files
 ```
 
